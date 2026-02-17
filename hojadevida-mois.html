@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Jose Moises Alvarez Contreras</title>
+    <style>
+        :root {
+            --primary-color: #003366;
+            --secondary-color: #555;
+            --bg-color: #f0f2f5;
+            --text-color: #333;
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .cv-card {
+            background: #fff;
+            max-width: 900px;
+            width: 100%;
+            padding: 50px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-top: 8px solid var(--primary-color);
+        }
+        .header {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 30px;
+        }
+        .profile-pic {
+            width: 160px;
+            height: 200px;
+            background-color: #e0e0e0;
+            object-fit: cover;
+            border: 1px solid #ddd;
+        }
+        .contact-info h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+        }
+        .contact-info h2 {
+            margin: 0 0 15px 0;
+            font-size: 18px;
+            color: var(--secondary-color);
+        }
+        .contact-details p {
+            margin: 4px 0;
+            font-size: 14px;
+        }
+        section {
+            margin-bottom: 25px;
+        }
+        h3 {
+            font-size: 18px;
+            color: var(--primary-color);
+            border-left: 4px solid var(--primary-color);
+            padding-left: 10px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        .grid-item {
+            display: flex;
+            margin-bottom: 12px;
+        }
+        .year {
+            min-width: 100px;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+        .content {
+            flex: 1;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+        }
+        .signature-box {
+            margin-top: 30px;
+            border-top: 1px solid #000;
+            width: 250px;
+            padding-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-card">
+    <div class="header">
+        <img src="foto_perfil.jpg" alt="JOSE MOISES ALVAREZ CONTRERAS" class="profile-pic">
+        <div class="contact-info">
+            <h1>JOSE MOISES ALVAREZ CONTRERAS</h1>
+            <h2>Ingeniería en Telecomunicaciones - 10 Semestre</h2>
+            <div class="contact-details">
+                <p><strong>Teléfono:</strong> +57 3228307706</p>
+                <p><strong>Email:</strong> jose.alvarez2@unipamplona.edu.co | jomois.111@gmail.com</p>
+                <p><strong>Ubicación:</strong> Avenida 7#3N-29. San Martin, Cúcuta</p>
+                <p><strong>Nacimiento:</strong> 05/Octubre/2000 - Cúcuta, Norte de Santander</p>
+            </div>
+        </div>
+    </div>
+
+    <section>
+        <h3>Perfil Profesional</h3>
+        <p>Estudiante de último semestre de Ingeniería en Telecomunicaciones interesado en el diseño, diagnóstico y soporte de redes LAN/WAN. Con enfoque en virtualización de funciones de red (NFV), telemática, redes definidas por software (SDN), ciberseguridad, bases de datos, programación, servicios cloud e Internet de las cosas (IoT).</p>
+    </section>
+
+    <section>
+        <h3>Educación</h3>
+        <div class="grid-item">
+            <div class="year">2020-2026</div>
+            <div class="content"><strong>Ingeniería en Telecomunicaciones (10 Semestre)</strong><br>Universidad de Pamplona. Sede Villa del Rosario</div>
+        </div>
+        <div class="grid-item">
+            <div class="year">2012-2017</div>
+            <div class="content"><strong>Bachiller Académico</strong><br>Instituto Técnico Mercedes Abrego. Cúcuta</div>
+        </div>
+    </section>
+
+    <section>
+        <h3>Distinciones y Actividades Extracurriculares</h3>
+        <div class="grid-item"><div class="year">2025</div><div class="content">Bootcamp de Programación (C++, Python, Javascript) - MinTic.</div></div>
+        <div class="grid-item"><div class="year">2023</div><div class="content">Asistente en el XVI Congreso Internacional CIETA - Universidad de Pamplona.</div></div>
+        <div class="grid-item"><div class="year">2022</div><div class="content">Asistente en el XV Congreso Internacional CIETA - Universidad de Pamplona.</div></div>
+        <div class="grid-item"><div class="year">2021</div><div class="content">Diplomado en Interventoría y Auditoría de proyectos - Politécnico de Colombia.</div></div>
+        <div class="grid-item"><div class="year">2021</div><div class="content">Introducción a la gestión de proyectos - Universidad Politécnica de Valencia.</div></div>
+        <div class="grid-item"><div class="year">2021</div><div class="content">Participación en la Rueda internacional de Investigación y Desarrollo - Asociación Colombiana de Dinámica de Sistemas (ACDS)</div></div>
+    </section>
+
+    <section>
+        <h3>Idiomas</h3>
+        <p><strong>Inglés:</strong> B1 (Conversación media, Lectura/Escritura alta) | <strong>Francés:</strong> A1.2 (Principiante)</p>
+    </section>
+
+    <section>
+        <h3>Referencias</h3>
+        <p><strong>Ing. Jairo Moreno Acosta</strong> - Coordinador Programa Ing. Telecomunicaciones (U. Pamplona) | Tel: +57 3157767363</p>
+        <p><strong>Ing. Francisco José Velandia Narvaez</strong> - Docente Programa Ing. Telecomunicaciones (U. Pamplona) | Tel: +57 3174732011</p>
+    </section>
+
+
+</div>
+
+</body>
+</html>
